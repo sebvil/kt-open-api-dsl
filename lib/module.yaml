@@ -1,0 +1,12 @@
+product:
+  type: jvm/lib
+
+settings:
+  kotlin:
+    serialization:
+      enabled: true
+
+dependencies:
+  - $kotlin.serialization.json
+  - org.jetbrains.kotlinx:kotlinx-schema-json:0.6.0: exported
+  - com.eygraber:uri-kmp:0.0.21: exported

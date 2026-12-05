@@ -1,0 +1,9 @@
+Kotlin Toolchain version 0.14.1 (f53674b, 2026-11-19)
+running on Linux 7.2.15-76070215-generic jvm arch amd64
+
+00:00.929 INFO  :lib:compileJvm           Slf4jExtensionsKt         Compiling module 'lib' for platform 'jvm'...
+00:01.415 INFO  :lib:compileJvm           KotlinBuildToolsApiKt     Non-incremental compilation will be performed: Compiler arguments changed
+00:03.379 INFO  :lib:compileJvm           MessagesKt                Compilation successful for 'lib' [jvm]
+00:03.384 INFO  :sample:compileJvm        Slf4jExtensionsKt         Compiling module 'sample' for platform 'jvm'...
+00:03.426 INFO  :sample:compileJvm        KotlinBuildToolsApiKt     Non-incremental compilation will be performed: Compiler arguments changed
+00:03.686 INFO  :sample:compileJvm        MessagesKt                Compilation successful for 'sample' [jvm]

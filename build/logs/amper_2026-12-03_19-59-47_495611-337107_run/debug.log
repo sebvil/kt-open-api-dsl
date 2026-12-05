@@ -1,0 +1,54 @@
+Kotlin Toolchain version 0.14.1 (f53674b, 2026-11-19)
+running on Linux 7.2.15-76070215-generic jvm arch amd64
+
+00:00.582 DEBUG                           MockProjectInitializer$DebugLogger Loaded text for file /home/sebas/dev/src/OpenApiKt/generator/module.yaml
+00:00.611 DEBUG                           MockProjectInitializer$DebugLogger Loaded text for file /home/sebas/dev/src/OpenApiKt/lib/module.yaml
+00:00.621 DEBUG                           MockProjectInitializer$DebugLogger Loaded text for file /home/sebas/dev/src/OpenApiKt/sample/module.yaml
+00:00.731 DEBUG :generator:resolveDependenciesJvm ResolveExternalDependenciesTask$Companion resolve dependencies generator -- main -- org.jetbrains.kotlin:kotlin-stdlib:2.4.20 -- resolvePlatform=jvm nativeTarget=null wasmTarget=null
+00:00.735 DEBUG provideJdk25-auto-distributions-any JdkProvider               JAVA_HOME is not set (or empty). The Kotlin Toolchain will provision a JDK instead.
+00:00.740 DEBUG :generator:resolveDependenciesJvm IncrementalCache          [inc] building 'generator:jvm:main'
+00:00.748 DEBUG provideKotlinToolchains2.4.20 IncrementalCache          [inc] 'resolve-org.jetbrains.kotlin-kotlin-build-tools-impl-2.4.20' is up-to-date according to state file at '/home/sebas/dev/src/OpenApiKt/build/incremental.state/resolve-org.jetbrains.kotlin-kotlin-build-tools-im-c158279dfa'
+00:00.764 DEBUG provideJdk25-auto-distributions-any IncrementalCache          [inc] 'jdk-provisioning_{"majorVersion":25}' is up-to-date according to state file at '/home/sebas/dev/src/OpenApiKt/build/incremental.state/jdk-provisioning___majorVersion__25_-a1d432fb5a'
+00:00.772 DEBUG :generator:resolveDependenciesJvm IncrementalCache          [inc] building '/home/sebas/dev/src/OpenApiKt/generator,leaf platforms,false,ResolutionConfigPlain(scope=COMPILE, platforms=[JVM], repositoryUrls=[https://repo1.maven.org/maven2]),false,true,NETWORK'
+00:00.936 DEBUG :generator:resolveDependenciesJvm IncrementalCache          [inc] '/home/sebas/dev/src/OpenApiKt/generator,leaf platforms,false,ResolutionConfigPlain(scope=COMPILE, platforms=[JVM], repositoryUrls=[https://repo1.maven.org/maven2]),false,true,NETWORK' changes: '/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlin/kotlin-stdlib/2.4.20/kotlin-stdlib-2.4.20.jar' CREATED, '/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/annotations/13.0/annotations-13.0.jar' CREATED
+00:00.940 DEBUG :generator:resolveDependenciesJvm IncrementalCache          [inc] 'generator:jvm:main' changes: '/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/annotations/13.0/annotations-13.0.jar' CREATED, '/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlin/kotlin-stdlib/2.4.20/kotlin-stdlib-2.4.20.jar' CREATED
+00:00.941 DEBUG :generator:resolveDependenciesJvm ResolveExternalDependenciesTask$Companion resolve dependencies generator -- main -- org.jetbrains.kotlin:kotlin-stdlib:2.4.20 -- resolvePlatform=JVM nativeTarget=null
+wasmTarget=null
+https://repo1.maven.org/maven2 https://maven.google.com resolved to:
+  .m2.cache/org/jetbrains/kotlin/kotlin-stdlib/2.4.20/kotlin-stdlib-2.4.20.jar
+  .m2.cache/org/jetbrains/annotations/13.0/annotations-13.0.jar
+00:00.942 DEBUG :generator:compileJvm     JvmCompileTask            compile generator -- main
+00:00.948 DEBUG :generator:compileJvm     IncrementalCache          [inc] building ':generator:compileJvm'
+00:00.949 INFO  :generator:compileJvm     Slf4jExtensionsKt         Compiling module 'generator' for platform 'jvm'...
+00:00.951 DEBUG :generator:compileJvm     JvmCompileTask            Compiling Kotlin/JVM sources for module 'generator'...
+00:00.958 DEBUG :generator:compileJvm     IncrementalCache          [inc] 'kotlin-jvm-classpath-snapshotting-annotations-13.0.jar-b7a0004ed1a8e37ac432876864b2cca03f1d6d2957c18e56b0f28b806caabece-2.4.20' is up-to-date according to state file at '/home/sebas/dev/src/OpenApiKt/build/incremental.state/kotlin-jvm-classpath-snapshotting-annotations-13.0-4e769f0589'
+00:00.958 DEBUG :generator:compileJvm     IncrementalCache          [inc] 'kotlin-jvm-classpath-snapshotting-kotlin-stdlib-2.4.20.jar-fe56bbb734620417aa21286f9660e391f0b33296ff082c4e935d3cde2e75a17a-2.4.20' is up-to-date according to state file at '/home/sebas/dev/src/OpenApiKt/build/incremental.state/kotlin-jvm-classpath-snapshotting-kotlin-stdlib-2.-abe789182c'
+00:01.327 DEBUG :generator:compileJvm     KotlinBuildToolsApiKt     Compiling using the in-process strategy
+00:01.353 DEBUG :generator:compileJvm     KotlinBuildToolsApiKt     Kotlin compiler args: -classpath /home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlin/kotlin-stdlib/2.4.20/kotlin-stdlib-2.4.20.jar:/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/annotations/13.0/annotations-13.0.jar -d /home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/generatorjvm/kotlin-output -jdk-home /home/sebas/.cache/JetBrains/Kotlin/extract.cache/5d18adf389-OpenJDK25U-jdk_x64_linux_hotspot_25.0.5.1_2.tar.gz.9f83cb.d/jdk-25.0.5.1+2 -Xjdk-release=25 -module-name generator -no-stdlib -Xenable-incremental-compilation
+00:01.355 DEBUG :generator:compileJvm     KotlinBuildToolsApiKt     Source changes: ToBeComputed
+00:01.355 DEBUG :generator:compileJvm     KotlinBuildToolsApiKt     Configuration inputs: ConfigurationInputs(icConfigurationInputsSnapshot={rootProjectDir=/home/sebas/dev/src/OpenApiKt, moduleBuildDir=/home/sebas/dev/src/OpenApiKt/build, outputDirs=null, useFirRunner=false, unsafeIncrementalCompilationForMultiplatform=false, monotonousIncrementalCompileSetExpansion=true, usePreciseJavaTracking=false, kotlinSourceFileExtensions=kt,kts, kotlinVersion=2.4.20}, compilerArgumentsInputsSnapshot=[-Xjdk-release=25, -classpath, -jdk-home, -module-name, -no-stdlib, /home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlin/kotlin-stdlib/2.4.20/kotlin-stdlib-2.4.20.jar:/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/annotations/13.0/annotations-13.0.jar, /home/sebas/.cache/JetBrains/Kotlin/extract.cache/5d18adf389-OpenJDK25U-jdk_x64_linux_hotspot_25.0.5.1_2.tar.gz.9f83cb.d/jdk-25.0.5.1+2, generator])
+00:01.368 INFO  :generator:compileJvm     KotlinBuildToolsApiKt     Non-incremental compilation will be performed: Unknown inputs changes
+00:01.369 DEBUG :generator:compileJvm     KotlinBuildToolsApiKt     Cleaning 2 output directories
+00:02.672 DEBUG :generator:compileJvm     KotlinBuildToolsApiKt     [KOTLIN] compile iteration: generator/src/main.kt
+00:02.672 DEBUG :generator:compileJvm     KotlinBuildToolsApiKt     Compile iteration:
+00:02.673 DEBUG :generator:compileJvm     KotlinBuildToolsApiKt       generator/src/main.kt
+00:02.673 DEBUG :generator:compileJvm     KotlinBuildToolsApiKt     Using Kotlin home directory <no_path>
+00:02.673 DEBUG :generator:compileJvm     KotlinBuildToolsApiKt     Exception on loading scripting plugin: java.lang.ClassNotFoundException: org.jetbrains.kotlin.scripting.compiler.plugin.ScriptingK2CompilerPluginRegistrar
+00:02.673 DEBUG :generator:compileJvm     KotlinBuildToolsApiKt     Scripting plugin will not be loaded: not all required jars are present in the classpath (missing files: [./kotlin-scripting-compiler.jar, ./kotlin-scripting-compiler-impl.jar, ./kotlin-scripting-common.jar, ./kotlin-scripting-jvm.jar])
+00:02.673 DEBUG :generator:compileJvm     KotlinBuildToolsApiKt     Configuring the compilation environment
+00:02.673 DEBUG :generator:compileJvm     KotlinBuildToolsApiKt     Using JDK home directory /home/sebas/.cache/JetBrains/Kotlin/extract.cache/5d18adf389-OpenJDK25U-jdk_x64_linux_hotspot_25.0.5.1_2.tar.gz.9f83cb.d/jdk-25.0.5.1+2
+00:02.673 DEBUG :generator:compileJvm     KotlinBuildToolsApiKt     Loading modules: [java.se, jdk.accessibility, jdk.attach, jdk.compiler, jdk.dynalink, jdk.httpserver, jdk.incubator.vector, jdk.jartool, jdk.javadoc, jdk.jconsole, jdk.jdi, jdk.jfr, jdk.jshell, jdk.jsobject, jdk.management, jdk.management.jfr, jdk.net, jdk.nio.mapmode, jdk.sctp, jdk.security.auth, jdk.security.jgss, jdk.unsupported, jdk.unsupported.desktop, jdk.xml.dom, java.base, java.compiler, java.datatransfer, java.desktop, java.xml, java.instrument, java.logging, java.management, java.management.rmi, java.rmi, java.naming, java.net.http, java.prefs, java.scripting, java.security.jgss, java.security.sasl, java.sql, java.transaction.xa, java.sql.rowset, java.xml.crypto, jdk.internal.jvmstat, jdk.internal.opt, jdk.zipfs, jdk.internal.md, jdk.management.agent, jdk.jdwp.agent, jdk.internal.ed, jdk.internal.le]
+00:02.673 DEBUG :generator:compileJvm     KotlinBuildToolsApiKt     Output:
+/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/generatorjvm/kotlin-output/MainKt.class
+Sources:
+/home/sebas/dev/src/OpenApiKt/generator/src/main.kt
+00:02.673 DEBUG :generator:compileJvm     KotlinBuildToolsApiKt     Output:
+/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/generatorjvm/kotlin-output/META-INF/generator.kotlin_module
+Sources:
+/home/sebas/dev/src/OpenApiKt/generator/src/main.kt
+00:02.733 DEBUG :generator:compileJvm     KotlinBuildToolsApiKt     [ClasspathSnapshot] Shrunk current classpath snapshot after compilation (shrink mode = NonIncremental), retained 1 / 862 classes
+00:02.763 INFO  :generator:compileJvm     MessagesKt                Compilation successful for 'generator' [jvm]
+00:02.766 DEBUG :generator:compileJvm     IncrementalCache          [inc] ':generator:compileJvm' changes: '/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/generatorjvm/kotlin-output/META-INF/generator.kotlin_module' CREATED, '/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/generatorjvm/kotlin-output/MainKt.class' CREATED
+00:02.771 DEBUG :generator:jarJvm         IncrementalCache          [inc] building ':generator:jarJvm'
+00:02.775 DEBUG :generator:jarJvm         IncrementalCache          [inc] ':generator:jarJvm' changes: '/home/sebas/dev/src/OpenApiKt/build/tasks/_generator_jarJvm/generator-jvm.jar' CREATED
+00:02.778 DEBUG :generator:runJvm         ProcessRunner             [cmd] /home/sebas/.cache/JetBrains/Kotlin/extract.cache/5d18adf389-OpenJDK25U-jdk_x64_linux_hotspot_25.0.5.1_2.tar.gz.9f83cb.d/jdk-25.0.5.1+2/bin/java @/home/sebas/dev/src/OpenApiKt/build/temp/java-args-17553976403527224237.txt

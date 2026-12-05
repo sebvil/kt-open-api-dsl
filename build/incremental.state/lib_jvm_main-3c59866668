@@ -1,0 +1,35 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {
+        "dependencies": "com.eygraber:uri-kmp:0.0.21|org.jetbrains.kotlin:kotlin-stdlib:2.4.20|org.jetbrains.kotlinx:kotlinx-schema-json:0.6.0|org.jetbrains.kotlinx:kotlinx-serialization-core:1.11.0|org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0|com.eygraber:uri-kmp:0.0.21|org.jetbrains.kotlin:kotlin-stdlib:2.4.20|org.jetbrains.kotlinx:kotlinx-schema-json:0.6.0|org.jetbrains.kotlinx:kotlinx-serialization-core:1.11.0|org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0",
+        "excludedDependencies": "",
+        "repositories": "https://repo1.maven.org/maven2|https://maven.google.com",
+        "resolveNativeTarget": "",
+        "resolvePlatform": "jvm",
+        "resolveWasmTarget": "",
+        "userCacheRoot": "/home/sebas/.cache/JetBrains/Kotlin"
+    },
+    "inputFiles": [],
+    "inputFilesState": {},
+    "outputValues": {
+        "serializedOutput": "{\"compileClasspath\":[\"/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlin/kotlin-stdlib/2.4.20/kotlin-stdlib-2.4.20.jar\",\"/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlinx/kotlinx-schema-json-jvm/0.6.0/kotlinx-schema-json-jvm-0.6.0.jar\",\"/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/com/eygraber/uri-kmp-jvm/0.0.21/uri-kmp-jvm-0.0.21.jar\",\"/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlinx/kotlinx-serialization-json-jvm/1.11.0/kotlinx-serialization-json-jvm-1.11.0.jar\",\"/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/annotations/13.0/annotations-13.0.jar\",\"/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.11.0/kotlinx-serialization-core-jvm-1.11.0.jar\"],\"runtimeClasspath\":[\"/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlin/kotlin-stdlib/2.4.20/kotlin-stdlib-2.4.20.jar\",\"/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlinx/kotlinx-schema-json-jvm/0.6.0/kotlinx-schema-json-jvm-0.6.0.jar\",\"/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/com/eygraber/uri-kmp-jvm/0.0.21/uri-kmp-jvm-0.0.21.jar\",\"/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlinx/kotlinx-serialization-json-jvm/1.11.0/kotlinx-serialization-json-jvm-1.11.0.jar\",\"/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/annotations/13.0/annotations-13.0.jar\",\"/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.11.0/kotlinx-serialization-core-jvm-1.11.0.jar\"],\"coordinateOverridesForPublishing\":{\"overrides\":[{\"platform\":\"JVM\",\"originalCoordinates\":{\"groupId\":\"org.jetbrains.kotlinx\",\"artifactId\":\"kotlinx-schema-json\",\"version\":\"0.6.0\"},\"variantCoordinates\":{\"groupId\":\"org.jetbrains.kotlinx\",\"artifactId\":\"kotlinx-schema-json-jvm\",\"version\":\"0.6.0\"}},{\"platform\":\"JVM\",\"originalCoordinates\":{\"groupId\":\"com.eygraber\",\"artifactId\":\"uri-kmp\",\"version\":\"0.0.21\"},\"variantCoordinates\":{\"groupId\":\"com.eygraber\",\"artifactId\":\"uri-kmp-jvm\",\"version\":\"0.0.21\"}},{\"platform\":\"JVM\",\"originalCoordinates\":{\"groupId\":\"org.jetbrains.kotlinx\",\"artifactId\":\"kotlinx-serialization-json\",\"version\":\"1.11.0\"},\"variantCoordinates\":{\"groupId\":\"org.jetbrains.kotlinx\",\"artifactId\":\"kotlinx-serialization-json-jvm\",\"version\":\"1.11.0\"}},{\"platform\":\"JVM\",\"originalCoordinates\":{\"groupId\":\"org.jetbrains.kotlinx\",\"artifactId\":\"kotlinx-serialization-core\",\"version\":\"1.11.0\"},\"variantCoordinates\":{\"groupId\":\"org.jetbrains.kotlinx\",\"artifactId\":\"kotlinx-serialization-core-jvm\",\"version\":\"1.11.0\"}}]}}"
+    },
+    "outputFiles": [
+        "/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/com/eygraber/uri-kmp-jvm/0.0.21/uri-kmp-jvm-0.0.21.jar",
+        "/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/annotations/13.0/annotations-13.0.jar",
+        "/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlin/kotlin-stdlib/2.4.20/kotlin-stdlib-2.4.20.jar",
+        "/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlinx/kotlinx-schema-json-jvm/0.6.0/kotlinx-schema-json-jvm-0.6.0.jar",
+        "/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.11.0/kotlinx-serialization-core-jvm-1.11.0.jar",
+        "/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlinx/kotlinx-serialization-json-jvm/1.11.0/kotlinx-serialization-json-jvm-1.11.0.jar"
+    ],
+    "outputFilesState": {
+        "/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/com/eygraber/uri-kmp-jvm/0.0.21/uri-kmp-jvm-0.0.21.jar": "size 73100 mtime 2026-12-04T06:26:31.496303087Z mode 436 owner sebas group sebas",
+        "/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/annotations/13.0/annotations-13.0.jar": "size 17536 mtime 2026-09-15T03:06:56.109104617Z mode 436 owner sebas group sebas",
+        "/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlin/kotlin-stdlib/2.4.20/kotlin-stdlib-2.4.20.jar": "size 1853314 mtime 2026-09-15T03:25:06.277325867Z mode 436 owner sebas group sebas",
+        "/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlinx/kotlinx-schema-json-jvm/0.6.0/kotlinx-schema-json-jvm-0.6.0.jar": "size 340279 mtime 2026-12-04T01:41:15.658328258Z mode 436 owner sebas group sebas",
+        "/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.11.0/kotlinx-serialization-core-jvm-1.11.0.jar": "size 404509 mtime 2026-10-08T00:21:55.154058281Z mode 436 owner sebas group sebas",
+        "/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlinx/kotlinx-serialization-json-jvm/1.11.0/kotlinx-serialization-json-jvm-1.11.0.jar": "size 294166 mtime 2026-12-03T20:52:57.470251162Z mode 436 owner sebas group sebas"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

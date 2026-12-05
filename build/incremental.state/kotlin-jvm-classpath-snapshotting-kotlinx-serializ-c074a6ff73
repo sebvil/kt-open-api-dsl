@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.11.0/kotlinx-serialization-core-jvm-1.11.0.jar"
+    ],
+    "inputFilesState": {
+        "/home/sebas/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.11.0/kotlinx-serialization-core-jvm-1.11.0.jar": "size 404509 mtime 2026-10-08T00:21:55.154058281Z mode 436 owner sebas group sebas"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/home/sebas/dev/src/OpenApiKt/build/ic-cache/classpath-snapshots/kotlinx-serialization-core-jvm-1.11.0.jar-a5ca39af075283e15136cf2125c3c0ea7101b6de7dc8cf7f03cc31bd98e6f760-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "/home/sebas/dev/src/OpenApiKt/build/ic-cache/classpath-snapshots/kotlinx-serialization-core-jvm-1.11.0.jar-a5ca39af075283e15136cf2125c3c0ea7101b6de7dc8cf7f03cc31bd98e6f760-2.4.20.abi": "size 75370 mtime 2026-12-03T21:11:41.816351029Z mode 436 owner sebas group sebas"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

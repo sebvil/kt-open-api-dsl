@@ -1,0 +1,39 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output"
+    ],
+    "inputFilesState": {
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/META-INF/lib.kotlin_module": "size 42 mtime 2026-12-04T07:00:02.716071256Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/OpenApiDslKt.class": "size 4334 mtime 2026-12-04T07:00:02.715206524Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/model/ContactDefinition$$serializer.class": "size 5612 mtime 2026-12-04T06:35:00.075723449Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/model/ContactDefinition$Builder.class": "size 2003 mtime 2026-12-04T06:35:00.075639339Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/model/ContactDefinition$Companion.class": "size 1327 mtime 2026-12-04T06:35:00.075664973Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/model/ContactDefinition.class": "size 6280 mtime 2026-12-04T06:35:00.075599439Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/model/FixMeAny.class": "size 2741 mtime 2026-12-04T07:00:02.71527058Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/model/InfoDefinition$$serializer.class": "size 6445 mtime 2026-12-04T06:53:56.040424876Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/model/InfoDefinition$Builder.class": "size 5283 mtime 2026-12-04T06:53:56.040347044Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/model/InfoDefinition$Companion.class": "size 1303 mtime 2026-12-04T06:53:56.040380129Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/model/InfoDefinition.class": "size 9271 mtime 2026-12-04T06:53:56.040217024Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/model/LicenseDefinition$$serializer.class": "size 5696 mtime 2026-12-04T06:53:56.040910957Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/model/LicenseDefinition$Builder.class": "size 2061 mtime 2026-12-04T06:53:56.040844751Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/model/LicenseDefinition$Companion.class": "size 1327 mtime 2026-12-04T06:53:56.040874003Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/model/LicenseDefinition.class": "size 6734 mtime 2026-12-04T06:53:56.0407722Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/model/OpenApiDefinition$$serializer.class": "size 7252 mtime 2026-12-04T07:00:02.715992293Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/model/OpenApiDefinition$Builder.class": "size 6267 mtime 2026-12-04T07:00:02.71591949Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/model/OpenApiDefinition$Companion.class": "size 1366 mtime 2026-12-04T07:00:02.715957637Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/model/OpenApiDefinition.class": "size 17362 mtime 2026-12-04T07:00:02.715847111Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/model/OpenApiSpecBuilder.class": "size 401 mtime 2026-12-04T06:27:53.066732873Z",
+        "/home/sebas/dev/src/OpenApiKt/build/artifacts/CompiledJvmArtifact/libjvm/kotlin-output/model/OpenApiSpecBuilderMarker.class": "size 859 mtime 2026-12-04T06:27:53.066717076Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/home/sebas/dev/src/OpenApiKt/build/ic-cache/classpath-snapshots/libjvm-kotlin-output-d6a3005c451c87defb0e1e52fd106b0e3aef2203230bbad1b69a5e826959a68e-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "/home/sebas/dev/src/OpenApiKt/build/ic-cache/classpath-snapshots/libjvm-kotlin-output-d6a3005c451c87defb0e1e52fd106b0e3aef2203230bbad1b69a5e826959a68e-2.4.20.abi": "size 30114 mtime 2026-12-04T07:00:02.777985354Z mode 436 owner sebas group sebas"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

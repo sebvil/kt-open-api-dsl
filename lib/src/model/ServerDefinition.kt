@@ -1,0 +1,12 @@
+package model
+
+import com.eygraber.uri.Uri
+import kotlinx.serialization.Serializable
+
+@Serializable
+data class ServerDefinition(
+    val url: Uri,
+    val description: String? = null,
+    val name: String? = null
+) {
+}
