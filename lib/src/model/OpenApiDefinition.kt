@@ -2,6 +2,8 @@ package model
 
 import com.eygraber.uri.Uri
 import com.eygraber.uri.toKmpUri
+import dev.sebvil.builderDslGen.Builder
+import dev.sebvil.builderDslGen.BuilderRequired
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
@@ -9,18 +11,19 @@ import kotlinx.serialization.Serializable
 data object FixMeAny
 
 @Serializable
+@Builder
 data class OpenApiDefinition(
-    val openApi: String,
-    val info: InfoDefinition,
+    @BuilderRequired val openApi: String,
+    @BuilderRequired val info: InfoDefinition,
     @SerialName(SELF) val self: Uri? = null,
     val jsonSchemaDialect: Uri? = "https://spec.openapis.org/oas/3.2/dialect/2026-02-26".toKmpUri(),
     val servers: List<FixMeAny> = listOf(FixMeAny),
-    val paths: Map<String, FixMeAny>? = null,
+    val paths: Map<String, PathDefinition>? = null,
     val webhooks: FixMeAny? = null,
     val components: FixMeAny? = null,
     val security: List<FixMeAny> = emptyList(),
     val tags: List<FixMeAny> = emptyList(),
-    val externalDocs: FixMeAny = FixMeAny
+    val externalDocs: FixMeAny? = null
 ) {
 
     init {
@@ -38,40 +41,6 @@ data class OpenApiDefinition(
             "one of paths, components, or webhooks must not be null"
         }
     }
-
-    class Builder internal constructor(val openApi: String, val infoDefinitionBuilder: InfoDefinition.Builder) :
-        OpenApiSpecBuilder {
-        @SerialName(SELF)
-        val self: Uri? = null
-        var jsonSchemaDialect: Uri? = "https://spec.openapis.org/oas/3.2/dialect/2026-02-26".toKmpUri()
-        var servers: List<FixMeAny> = listOf(FixMeAny)
-        var paths: Map<String, FixMeAny>? = null
-        var webhooks: FixMeAny? = null
-        var components: FixMeAny? = null
-        var security: List<FixMeAny> = emptyList()
-        var tags: List<FixMeAny> = emptyList()
-        var externalDocs: FixMeAny = FixMeAny
-
-        fun info(buildAction: InfoDefinition.Builder.() -> Unit) {
-            infoDefinitionBuilder.apply(buildAction)
-        }
-
-
-        fun build(): OpenApiDefinition = OpenApiDefinition(
-            openApi = openApi,
-            info = infoDefinitionBuilder.build(),
-            self = self,
-            jsonSchemaDialect = jsonSchemaDialect,
-            servers = servers,
-            paths = paths,
-            webhooks = webhooks,
-            components = components,
-            security = security,
-            tags = tags,
-            externalDocs = externalDocs,
-        )
-    }
-
 
     companion object {
         private const val SELF = $$"$self"

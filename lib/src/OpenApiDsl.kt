@@ -1,21 +1,26 @@
 import kotlinx.serialization.json.Json
 import model.InfoDefinition
 import model.OpenApiDefinition
-
+import model.OpenApiDefinitionBuilder
+import model.buildInfoDefinition
+import model.buildOpenApiDefinition
 
 
 fun openApiSpec(
     openApiVersion: String,
     title: String,
     specVersion: String,
-    buildAction: OpenApiDefinition.Builder.() -> Unit
+    buildAction: OpenApiDefinitionBuilder.() -> Unit
 ): OpenApiDefinition {
-    return OpenApiDefinition.Builder(
+    return buildOpenApiDefinition(
         openApi = openApiVersion,
-        infoDefinitionBuilder = InfoDefinition.Builder(title = title, version = specVersion)
-    ).apply {
+    ) {
+        info {
+            this.title = title
+            version = specVersion
+        }
         buildAction()
-    }.build()
+    }
 }
 
 fun OpenApiDefinition.toJson(): String {

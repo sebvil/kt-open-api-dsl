@@ -5,8 +5,19 @@ settings:
   kotlin:
     serialization:
       enabled: true
+    ksp:
+      version: 2.3.15
+      processors:
+        - dev.sebvil.builderDslGen:processor:0.1.0
+      processorOptions:
+        builderDslGen.defaultInterface: "model.OpenApiSpecBuilder"
+
 
 dependencies:
   - $kotlin.serialization.json
   - org.jetbrains.kotlinx:kotlinx-schema-json:0.6.0: exported
   - com.eygraber:uri-kmp:0.0.21: exported
+  - dev.sebvil.builderDslGen:annotations:0.1.0
+
+repositories:
+  - mavenLocal
