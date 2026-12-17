@@ -1,8 +1,6 @@
 package dev.sebvil.openapi.dsl.model
 
 import com.eygraber.uri.Uri
-import com.eygraber.uri.toKmpUri
-import dev.sebvil.builderDslGen.Builder
 import dev.sebvil.builderDslGen.BuilderRequired
 import dev.sebvil.openapi.dsl.model.annotations.DefaultUri
 import kotlinx.serialization.SerialName
