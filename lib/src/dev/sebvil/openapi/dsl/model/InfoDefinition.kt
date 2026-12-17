@@ -1,4 +1,4 @@
-package model
+package dev.sebvil.openapi.dsl.model
 
 import com.eygraber.uri.Uri
 import dev.sebvil.builderDslGen.Builder

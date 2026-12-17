@@ -1,4 +1,6 @@
 import com.eygraber.uri.toKmpUri
+import dev.sebvil.openapi.dsl.openApiSpec
+import dev.sebvil.openapi.dsl.toJson
 
 fun main() {
     val spec = openApiSpec(

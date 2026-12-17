@@ -1,4 +1,4 @@
-package model
+package dev.sebvil.openapi.dsl.model
 
 import dev.sebvil.builderDslGen.Builder
 import kotlinx.serialization.Serializable

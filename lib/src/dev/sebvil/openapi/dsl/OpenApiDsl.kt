@@ -1,9 +1,9 @@
+package dev.sebvil.openapi.dsl
+
 import kotlinx.serialization.json.Json
-import model.InfoDefinition
-import model.OpenApiDefinition
-import model.OpenApiDefinitionBuilder
-import model.buildInfoDefinition
-import model.buildOpenApiDefinition
+import dev.sebvil.openapi.dsl.model.OpenApiDefinition
+import dev.sebvil.openapi.dsl.model.OpenApiDefinitionBuilder
+import dev.sebvil.openapi.dsl.model.buildOpenApiDefinition
 
 
 fun openApiSpec(

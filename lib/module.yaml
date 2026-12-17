@@ -10,7 +10,7 @@ settings:
       processors:
         - dev.sebvil.builderDslGen:processor:0.1.0
       processorOptions:
-        builderDslGen.defaultInterface: "model.OpenApiSpecBuilder"
+        builderDslGen.defaultInterface: dev.sebvil.openapi.dsl.model.OpenApiSpecBuilder
 
 
 dependencies:
