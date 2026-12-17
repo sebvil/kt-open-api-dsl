@@ -9,9 +9,6 @@ settings:
       version: 2.3.15
       processors:
         - dev.sebvil.builderDslGen:processor:0.1.0
-      processorOptions:
-        builderDslGen.defaultInterface: dev.sebvil.openapi.dsl.model.OpenApiSpecBuilder
-
 
 dependencies:
   - $kotlin.serialization.json

@@ -4,6 +4,5 @@ import dev.sebvil.builderDslGen.Builder
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.Serializer
 
-@Serializable
-@Builder
+@OpenApiBuilder
 data class PathDefinition(val summary: String? = null)

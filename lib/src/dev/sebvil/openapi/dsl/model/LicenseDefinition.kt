@@ -5,8 +5,7 @@ import dev.sebvil.builderDslGen.Builder
 import dev.sebvil.builderDslGen.BuilderRequired
 import kotlinx.serialization.Serializable
 
-@Serializable
-@Builder
+@OpenApiBuilder
 data class LicenseDefinition(@BuilderRequired val name: String, val identifier: String? = null, val url: Uri? = null) {
     init {
         check((identifier != null).xor(url != null)) {

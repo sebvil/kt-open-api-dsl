@@ -10,8 +10,7 @@ import kotlinx.serialization.Serializable
 @Serializable
 data object FixMeAny
 
-@Serializable
-@Builder
+@OpenApiBuilder
 data class OpenApiDefinition(
     @BuilderRequired val openApi: String,
     @BuilderRequired val info: InfoDefinition,
