@@ -4,6 +4,7 @@ import com.eygraber.uri.Uri
 import com.eygraber.uri.toKmpUri
 import dev.sebvil.builderDslGen.Builder
 import dev.sebvil.builderDslGen.BuilderRequired
+import dev.sebvil.openapi.dsl.model.annotations.DefaultUri
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
@@ -15,8 +16,8 @@ data class OpenApiDefinition(
     @BuilderRequired val openApi: String,
     @BuilderRequired val info: InfoDefinition,
     @SerialName(SELF) val self: Uri? = null,
-    val jsonSchemaDialect: Uri? = "https://spec.openapis.org/oas/3.2/dialect/2026-02-26".toKmpUri(),
-    val servers: List<FixMeAny> = listOf(FixMeAny),
+    @DefaultUri("https://spec.openapis.org/oas/3.2/dialect/2026-02-26") val jsonSchemaDialect: Uri?,
+    val servers: List<ServerDefinition>,
     val paths: Map<String, PathDefinition>? = null,
     val webhooks: FixMeAny? = null,
     val components: FixMeAny? = null,
